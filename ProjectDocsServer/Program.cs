@@ -17,7 +17,6 @@ builder.Services
     .AddMcpServer()
     .WithResources<ProjectResources>()
     .WithStdioServerTransport()
-    .WithHttpTransport()
     .WithResourcesFromAssembly();
 
 var app = builder.Build();
